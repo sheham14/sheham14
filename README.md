@@ -1,7 +1,6 @@
 ## Hi, I'm Sheham 👋
 
-Full-stack developer based in St. John's, NL. I build products end-to-end, from the model or database to the interface people use, and I co-run [Hexiv](https://hexiv.co), a digital agency, where I handle the technical side.
-
+Full-stack developer based in St. John's, NL. I build products end-to-end, from the model or database to the interface people use.
 🔍 **Currently open to full-stack and applied AI developer roles in St. John's.**
 
 **What I've been building:**
